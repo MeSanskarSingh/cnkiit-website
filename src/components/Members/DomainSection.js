@@ -3,7 +3,11 @@
 import Slider from "@/components/Members/Slider";
 import Image from "next/image";
 import React from 'react';
-import { Instagram, Linkedin, Twitter } from 'lucide-react';
+import { 
+  FaInstagram, 
+  FaLinkedinIn, 
+  FaXTwitter 
+} from "react-icons/fa6";
 
 // SocialIcons component for lead and member cards
 function SocialIcons({ socials }) {
@@ -11,17 +15,17 @@ function SocialIcons({ socials }) {
     <div className="flex gap-5 justify-center mt-2">
       {socials?.instagram && (
         <a href={socials.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-          <Instagram className="text-[#D9C921] w-5 h-5 hover:scale-110 transition" />
+          <FaInstagram className="text-[#D9C921] w-5 h-5 hover:scale-110 transition" />
         </a>
       )}
       {socials?.linkedin && (
         <a href={socials.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-          <Linkedin className="text-[#D9C921] w-5 h-5 hover:scale-110 transition" />
+          <FaLinkedinIn className="text-[#D9C921] w-5 h-5 hover:scale-110 transition" />
         </a>
       )}
       {socials?.twitter && (
         <a href={socials.twitter} target="_blank" rel="noopener noreferrer" aria-label="Twitter">
-          <Twitter className="text-[#D9C921] w-5 h-5 hover:scale-110 transition" />
+          <FaXTwitter className="text-[#D9C921] w-5 h-5 hover:scale-110 transition" />
         </a>
       )}
     </div>
