@@ -1,7 +1,17 @@
 "use client";
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, MapPin, Instagram, Linkedin, Twitter, Send, User, MessageSquare } from 'lucide-react';
+import { 
+  FaInstagram, 
+  FaLinkedinIn, 
+  FaXTwitter,
+  FaPaperPlane,
+  FaUser,
+  FaLocationDot
+} from "react-icons/fa6";
+
+import { MdEmail } from "react-icons/md";
+import { BiMessageRounded } from "react-icons/bi";
 import Image from 'next/image';
 import { SparklesCore } from '@/ui/sparkles';
 import { BackgroundBeams } from '@/ui/background-beams';
@@ -91,7 +101,7 @@ export default function ContactPage() {
                 <div className="absolute -inset-1 bg-gradient-to-r from-[#fa5935] to-[#FF8820] rounded-3xl blur opacity-40 group-hover:opacity-60 transition duration-1000"></div>
                 <div className="relative bg-[#1a1616] p-4 rounded-3xl">
                                 <Image
-                                  src="/AboutNinjas.png"
+                                  src="/ContactNinjas.png"
                                   alt="Coding Ninjas"
                                   width={500}
                                   height={350}
@@ -111,7 +121,7 @@ export default function ContactPage() {
                 >
                   <div className="flex items-center space-x-4 mb-4">
                     <div className="p-2 bg-gradient-to-r from-[#fa5935] to-[#FF8820] rounded-full">
-                      <Mail className="w-6 h-6 text-white" />
+                      <MdEmail className="w-6 h-6 text-white" />
                     </div>
                     <div>
                       <h3 className="text-lg font-bold text-white">Email Us</h3>
@@ -128,7 +138,7 @@ export default function ContactPage() {
                 >
                   <div className="flex items-center space-x-4 mb-2">
                     <div className="p-2 bg-gradient-to-r from-[#8d0e0e] to-[#fa5935] rounded-full">
-                      <MapPin className="w-6 h-6 text-white" />
+                      <FaLocationDot className="w-6 h-6 text-white" />
                     </div>
                     <div>
                       <h3 className="text-lg font-bold text-white">Visit Us</h3>
@@ -148,22 +158,22 @@ export default function ContactPage() {
                   <h3 className="text-xl font-bold text-white mb-4">Follow Us</h3>
                   <div className="flex space-x-4">
                     <a 
-                      href="https://www.instagram.com/cnkiit?igsh=OGxuOXJuOTcwZTNn"
+                      href="https://www.instagram.com/cnkiit"
                       className="group p-3 bg-[#1a1616]/60 rounded-full hover:bg-gradient-to-r hover:from-[#fa5935] hover:to-[#FF8820] transition-all duration-300 transform hover:scale-110 border border-gray-700/50 hover:border-[#fa5935]/50"
                     >
-                      <Instagram className="w-6 h-6 text-white group-hover:animate-pulse" />
+                      <FaInstagram className="w-6 h-6 text-white group-hover:animate-pulse" />
                     </a>
                     <a 
                       href="https://www.linkedin.com/company/coding-ninjas-kiit/"
                       className="group p-3 bg-[#1a1616]/60 rounded-full hover:bg-gradient-to-r hover:from-[#8d0e0e] hover:to-[#fa5935] transition-all duration-300 transform hover:scale-110 border border-gray-700/50 hover:border-[#8d0e0e]/50"
                     >
-                      <Linkedin className="w-6 h-6 text-white group-hover:animate-pulse" />
+                      <FaLinkedinIn  className="w-6 h-6 text-white group-hover:animate-pulse" />
                     </a>
                     <a 
                       href="#"
                       className="group p-3 bg-[#1a1616]/60 rounded-full hover:bg-gradient-to-r hover:from-gray-700 hover:to-[#8d0e0e] transition-all duration-300 transform hover:scale-110 border border-gray-700/50 hover:border-gray-400/50"
                     >
-                      <Twitter className="w-6 h-6 text-white group-hover:animate-pulse" />
+                      <FaXTwitter  className="w-6 h-6 text-white group-hover:animate-pulse" />
                     </a>
                   </div>
                 </motion.div>
@@ -195,7 +205,7 @@ export default function ContactPage() {
                     </label>
                     <div className="flex items-center space-x-2">
                       <div className="p-3 bg-gradient-to-r from-[#fa5935] to-[#FF8820] rounded-xl">
-                        <User className="w-5 h-5 text-white" />
+                        <FaUser className="w-5 h-5 text-white" />
                       </div>
                       <input
                         type="text"
@@ -221,7 +231,7 @@ export default function ContactPage() {
                     </label>
                     <div className="flex items-center space-x-2">
                       <div className="p-3 bg-gradient-to-r from-[#fa5935] to-[#FF8820] rounded-xl">
-                        <Mail className="w-5 h-5 text-white" />
+                        <MdEmail className="w-5 h-5 text-white" />
                       </div>
                       <input
                         type="email"
@@ -247,7 +257,7 @@ export default function ContactPage() {
                     </label>
                     <div className="flex items-start space-x-2">
                       <div className="p-3 bg-gradient-to-r from-[#fa5935] to-[#FF8820] rounded-xl">
-                        <MessageSquare className="w-5 h-5 text-white" />
+                        <BiMessageRounded className="w-5 h-5 text-white" />
                       </div>
                       <textarea
                         id="message"
@@ -278,7 +288,7 @@ export default function ContactPage() {
                           <div className="animate-spin rounded-full h-5 w-5 border-b-2 border-white"></div>
                         ) : (
                           <>
-                            <Send className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+                            <FaPaperPlane className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
                             <span>Send Message</span>
                           </>
                         )}
