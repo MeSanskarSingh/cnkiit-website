@@ -22,7 +22,7 @@ const Footer = () => {
   ];
 
   const contactInfo = [
-    { title: "Email", value: "queries.codingninjaskiitchapter@gmail.com", icon: <MdEmail size={16} /> },
+    { title: "Email us at", value: "cnkiit@gmail.com", icon: <MdEmail size={16} /> },
     { title: "KIIT UNIVERSITY", value: "", icon: <MdLocationOn size={16} /> },
     { title: "BHUBANESHWAR - 751024", value: "" },
     { title: "ODISHA, INDIA", value: "" },

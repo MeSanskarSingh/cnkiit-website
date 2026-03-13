@@ -125,7 +125,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="text-lg font-bold text-white">Email Us</h3>
-                      <p className="text-[#bfbfbd]">codingninjas@gmail.com</p>
+                      <p className="text-[#bfbfbd]">cnkiit@gmail.com</p>
                     </div>
                   </div>
                 </motion.div>

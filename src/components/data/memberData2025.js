@@ -132,9 +132,9 @@ export const domains = {
     icon: FaRobot,
     color: "from-[#fa5935] to-[#FF8820]",
     lead: {
-      name: "Keshav dudani",
+      name: "Keshav Dudani",
       role: "LEAD",
-      image: "/demo.png",
+      image: "/ML_Keshav_Dudani.jpeg",
       socials: {
         instagram: "#",
         linkedin: "#",
@@ -482,7 +482,7 @@ export const domains = {
     icon: FaCloud,
     color: "from-[#FF8820] to-[#8d0e0e]",
     lead: {
-      name: "Ankush saini",
+      name: "Ankush Saini",
       role: "LEAD",
       image: "/demo.png",
       socials: {
