@@ -2,24 +2,30 @@
 
 import React, { useRef, useState, useCallback } from 'react';
 import Image from 'next/image';
-import { ChevronLeft, ChevronRight , Instagram , Linkedin, Twitter } from 'lucide-react';
+import {
+  FaChevronLeft,
+  FaChevronRight,
+  FaInstagram,
+  FaLinkedinIn,
+  FaXTwitter,
+} from "react-icons/fa";
 
 function SocialIcons({ socials }) {
   return (
     <div className="flex gap-5 justify-center mt-2">
       {socials?.instagram && (
         <a href={socials.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-          <Instagram className="text-[#D9C921] w-5 h-5 hover:scale-110 transition" />
+          <FaInstagram className="text-[#D9C921] w-5 h-5 hover:scale-110 transition" />
         </a>
       )}
       {socials?.linkedin && (
         <a href={socials.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-          <Linkedin className="text-[#D9C921] w-5 h-5 hover:scale-110 transition" />
+          <FaLinkedinIn className="text-[#D9C921] w-5 h-5 hover:scale-110 transition" />
         </a>
       )}
       {socials?.twitter && (
         <a href={socials.twitter} target="_blank" rel="noopener noreferrer" aria-label="Twitter">
-          <Twitter className="text-[#D9C921] w-5 h-5 hover:scale-110 transition" />
+          <FaXTwitter  className="text-[#D9C921] w-5 h-5 hover:scale-110 transition" />
         </a>
       )}
     </div>
@@ -64,7 +70,7 @@ export default function Slider({ members, showAll }) {
           onClick={() => scroll('left')}
           className="absolute left-4 top-1/2 -translate-y-1/2 z-10 bg-[#D9C921] hover:bg-[#B8A91C] text-black p-3 rounded-full shadow-lg transition-all duration-300"
         >
-          <ChevronLeft size={24} />
+          <FaChevronLeft size={24} />
         </button>
       )}
 
@@ -73,7 +79,7 @@ export default function Slider({ members, showAll }) {
           onClick={() => scroll('right')}
           className="absolute right-4 top-1/2 -translate-y-1/2 z-10 bg-[#D9C921] hover:bg-[#B8A91C] text-black p-3 rounded-full shadow-lg transition-all duration-300"
         >
-          <ChevronRight size={24} />
+          <FaChevronRight size={24} />
         </button>
       )}
 

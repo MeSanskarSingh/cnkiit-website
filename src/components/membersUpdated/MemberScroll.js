@@ -1,11 +1,20 @@
 import React, { useState, useRef } from 'react';
-import { ChevronDown, Users, Crown, ChevronLeft, ChevronRight, Instagram, Linkedin, Github, Calendar } from 'lucide-react';
+import {
+  FaChevronDown,
+  FaCrown,
+  FaChevronLeft,
+  FaChevronRight,
+  FaInstagram,
+  FaLinkedinIn,
+  FaGithub,
+  FaCalendarAlt
+} from "react-icons/fa";
 import * as memberData2025 from '../data/memberData2025';
 import * as memberData2026 from '../data/memberData2026';
 
 const MemberScroll = () => {
   const [expandedDomains, setExpandedDomains] = useState({});
-  const [selectedYear, setSelectedYear] = useState(2025);
+  const [selectedYear, setSelectedYear] = useState(2026);
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
   const scrollRefs = useRef({});
 
@@ -13,17 +22,20 @@ const MemberScroll = () => {
   const memberDataByYear = {
     2025: {
       leadership: memberData2025.leadership,
+      heads: memberData2025.heads,
       domains: memberData2025.domains
     },
-    // 2026: {
-    //   leadership: memberData2026.leadership,
-    //   domains: memberData2026.domains
-    // }
+    2026: {
+      leadership: memberData2026.leadership,
+      heads: memberData2026.heads,
+      domains: memberData2026.domains
+    }
   };
 
   // Get current year data
   const currentData = memberDataByYear[selectedYear];
   const currentLeadershipData = currentData?.leadership || memberData2025.leadership;
+  const currentHeadsData = currentData?.heads || memberData2025.heads || [];
   const currentDomainsData = currentData?.domains || memberData2025.domains;
 
   const scrollLeft = (domainName) => {
@@ -63,7 +75,7 @@ const MemberScroll = () => {
           {/* Position below name */}
           <div className="flex justify-center mb-4 ">
             <span className="inline-flex items-center bg-gradient-to-r from-[#FF8820] to-[#fa5935] text-white px-2 sm:px-3 py-1 sm:py-1.5 rounded-full text-xs sm:text-sm font-normal shadow-2xl shadow-[#FF8820]/40 backdrop-blur-sm border border-white/30">
-              <Crown className="w-3 h-3 inline mr-1" />
+              <FaCrown className="w-3 h-3 inline mr-1" />
               {leader.position}
             </span>
           </div>
@@ -73,19 +85,19 @@ const MemberScroll = () => {
               href={leader.social?.instagram || '#'} 
               className="group/social p-2 sm:p-3 bg-[#1c1919]/70 backdrop-blur-sm rounded-full hover:bg-gradient-to-r hover:from-[#fa5935] hover:to-[#FF8820] transition-all duration-300 transform hover:scale-110 shadow-xl hover:shadow-[#fa5935]/40 border border-gray-600/50 hover:border-[#fa5935]/50"
             >
-              <Instagram className="w-3 h-3 sm:w-4 sm:h-4 text-white group-hover/social:animate-pulse" />
+              <FaInstagram className="w-3 h-3 sm:w-4 sm:h-4 text-white group-hover/social:animate-pulse" />
             </a>
             <a 
               href={leader.social?.linkedin || '#'} 
               className="group/social p-2 sm:p-3 bg-[#1c1919]/70 backdrop-blur-sm rounded-full hover:bg-gradient-to-r hover:from-[#8d0e0e] hover:to-[#fa5935] transition-all duration-300 transform hover:scale-110 shadow-xl hover:shadow-[#8d0e0e]/40 border border-gray-600/50 hover:border-[#8d0e0e]/50"
             >
-              <Linkedin className="w-3 h-3 sm:w-4 sm:h-4 text-white group-hover/social:animate-pulse" />
+              <FaLinkedinIn className="w-3 h-3 sm:w-4 sm:h-4 text-white group-hover/social:animate-pulse" />
             </a>
             <a 
               href={leader.social?.github || '#'} 
               className="group/social p-2 sm:p-3 bg-[#1c1919]/70 backdrop-blur-sm rounded-full hover:bg-gradient-to-r hover:from-gray-700 hover:to-[#8d0e0e] transition-all duration-300 transform hover:scale-110 shadow-xl hover:shadow-[#8d0e0e]/40 border border-gray-600/50 hover:border-gray-400/50"
             >
-              <Github className="w-3 h-3 sm:w-4 sm:h-4 text-white group-hover/social:animate-pulse" />
+              <FaGithub className="w-3 h-3 sm:w-4 sm:h-4 text-white group-hover/social:animate-pulse" />
             </a>
           </div>
         </div>
@@ -107,8 +119,8 @@ const MemberScroll = () => {
           />
           {isLead && (
             <div className="absolute top-4 right-4 bg-gradient-to-r from-[#fa5935] to-[#FF8820] text-white px-2 sm:px-4 py-1 sm:py-2 rounded-full text-xs sm:text-sm font-bold shadow-2xl shadow-[#fa5935]/40 z-20 backdrop-blur-sm border border-white/30">
-              <Crown className="w-4 h-4 inline mr-1" />
-              LEAD
+              <FaCrown className="w-4 h-4 inline mr-1" />
+              {member.role || "LEAD"}
             </div>
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent z-10" />
@@ -126,19 +138,19 @@ const MemberScroll = () => {
               href={member.social?.instagram || '#'} 
               className="group/social p-1 sm:p-2 bg-[#1c1919]/70 backdrop-blur-sm rounded-full hover:bg-gradient-to-r hover:from-[#fa5935] hover:to-[#FF8820] transition-all duration-300 transform hover:scale-110 shadow-xl hover:shadow-[#fa5935]/40 border border-gray-600/50 hover:border-[#fa5935]/50"
             >
-              <Instagram className="w-2 h-2 sm:w-3 sm:h-3 text-white group-hover/social:animate-pulse" />
+              <FaInstagram className="w-2 h-2 sm:w-3 sm:h-3 text-white group-hover/social:animate-pulse" />
             </a>
             <a 
               href={member.social?.linkedin || '#'} 
               className="group/social p-1 sm:p-2 bg-[#1c1919]/70 backdrop-blur-sm rounded-full hover:bg-gradient-to-r hover:from-[#8d0e0e] hover:to-[#fa5935] transition-all duration-300 transform hover:scale-110 shadow-xl hover:shadow-[#8d0e0e]/40 border border-gray-600/50 hover:border-[#8d0e0e]/50"
             >
-              <Linkedin className="w-2 h-2 sm:w-3 sm:h-3 text-white group-hover/social:animate-pulse" />
+              <FaLinkedinIn className="w-2 h-2 sm:w-3 sm:h-3 text-white group-hover/social:animate-pulse" />
             </a>
             <a 
               href={member.social?.github || '#'} 
               className="group/social p-1 sm:p-2 bg-[#1c1919]/70 backdrop-blur-sm rounded-full hover:bg-gradient-to-r hover:from-gray-700 hover:to-[#8d0e0e] transition-all duration-300 transform hover:scale-110 shadow-xl hover:shadow-[#8d0e0e]/40 border border-gray-600/50 hover:border-gray-400/50"
             >
-              <Github className="w-2 h-2 sm:w-3 sm:h-3 text-white group-hover/social:animate-pulse" />
+              <FaGithub className="w-2 h-2 sm:w-3 sm:h-3 text-white group-hover/social:animate-pulse" />
             </a>
           </div>
         </div>
@@ -164,12 +176,12 @@ const MemberScroll = () => {
                     className="cursor-pointer relative group px-6 py-3 bg-gradient-to-r from-[#1c1919] to-[#0d0d0d] backdrop-blur-xl rounded-xl border border-gray-800/50 hover:border-[#fa5935]/50 transition-all duration-150 shadow-xl shadow-black/60 hover:shadow-[#fa5935]/20 min-w-[140px] flex items-center justify-between"
                   >
                     <div className="flex items-center space-x-2">
-                      <Calendar className="w-4 h-4 text-[#fa5935] group-hover:text-[#FF8820] transition-colors duration-150" />
+                      <FaCalendarAlt className="w-4 h-4 text-[#fa5935] group-hover:text-[#FF8820] transition-colors duration-150" />
                       <span className="text-white font-semibold text-base group-hover:text-[#fa5935] transition-colors duration-150">
                         {selectedYear}
                       </span>
                     </div>
-                    <ChevronDown 
+                    <FaChevronDown 
                       className={`w-4 h-4 text-gray-400 group-hover:text-[#fa5935] transition-all duration-150 ${
                         isDropdownOpen ? 'rotate-180' : 'rotate-0'
                       }`} 
@@ -194,7 +206,7 @@ const MemberScroll = () => {
                                   : 'text-gray-300 hover:text-white hover:bg-gradient-to-r hover:from-[#fa5935]/20 hover:to-[#FF8820]/20'
                               }`}
                             >
-                              <Calendar className={`w-3 h-3 transition-all duration-150 ${
+                              <FaCalendarAlt className={`w-3 h-3 transition-all duration-150 ${
                                 selectedYear === parseInt(year) 
                                   ? 'text-white' 
                                   : 'text-gray-400'
@@ -227,7 +239,7 @@ const MemberScroll = () => {
               {/* Main title centered */}
               <div className="text-center">
                 <h1 className="text-3xl sm:text-5xl font-bold text-white mb-4 sm:mb-6">
-                  Our Leaders
+                  Our Leader
                 </h1>
               </div>
               
@@ -240,12 +252,12 @@ const MemberScroll = () => {
                     className="cursor-pointer relative group px-4 sm:px-6 py-2 sm:py-3 bg-gradient-to-r from-[#1c1919] to-[#0d0d0d] backdrop-blur-xl rounded-xl border border-gray-800/50 hover:border-[#fa5935]/50 transition-all duration-150 shadow-xl shadow-black/60 hover:shadow-[#fa5935]/20 min-w-[120px] sm:min-w-[140px] flex items-center justify-between"
                   >
                     <div className="flex items-center space-x-2">
-                      <Calendar className="w-4 h-4 text-[#fa5935] group-hover:text-[#FF8820] transition-colors duration-150" />
+                      <FaCalendarAlt className="w-4 h-4 text-[#fa5935] group-hover:text-[#FF8820] transition-colors duration-150" />
                       <span className="text-white font-semibold text-sm sm:text-base group-hover:text-[#fa5935] transition-colors duration-150">
                         {selectedYear}
                       </span>
                     </div>
-                    <ChevronDown 
+                    <FaChevronDown 
                       className={`w-4 h-4 text-gray-400 group-hover:text-[#fa5935] transition-all duration-150 ${
                         isDropdownOpen ? 'rotate-180' : 'rotate-0'
                       }`} 
@@ -270,7 +282,7 @@ const MemberScroll = () => {
                                   : 'text-gray-300 hover:text-white hover:bg-gradient-to-r hover:from-[#fa5935]/20 hover:to-[#FF8820]/20'
                               }`}
                             >
-                              <Calendar className={`w-3 h-3 transition-all duration-150 ${
+                              <FaCalendarAlt className={`w-3 h-3 transition-all duration-150 ${
                                 selectedYear === parseInt(year) 
                                   ? 'text-white' 
                                   : 'text-gray-400'
@@ -310,6 +322,29 @@ const MemberScroll = () => {
             </div>
           </div>
 
+          {/* Our Heads Section */}
+          {currentHeadsData && currentHeadsData.length > 0 && (
+            <div className="mb-16 sm:mb-32">
+              <div className="relative mb-8 sm:mb-16">
+                <div className="text-center">
+                  <h1 className="text-3xl sm:text-5xl font-bold text-white mb-4 sm:mb-6">
+                    Our Heads
+                  </h1>
+                </div>
+              </div>
+
+              {/* Heads Cards */}
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-8 sm:gap-12 px-4 sm:px-0">
+                {currentHeadsData.map((leader) => (
+                  <div key={leader.id} className="relative">
+                    <div className="absolute -inset-4 bg-gradient-to-r from-[#FF8820]/25 to-[#fa5935]/25 rounded-3xl blur-2xl animate-pulse"></div>
+                    <LeadershipCard leader={leader} />
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
           {/* Domains */}
           <div className="space-y-16 sm:space-y-32">
             {Object.entries(currentDomainsData).map(([domainName, domainData], domainIndex) => {
@@ -345,7 +380,7 @@ const MemberScroll = () => {
                         </h2>
                         <div className="flex items-center justify-center sm:justify-start text-[#bfbfbd] mb-4 sm:mb-6">
                           <span className="text-base sm:text-xl drop-shadow-md font-medium">
-                            {domainData.members.length + 1} Team Members
+                            {domainData.members.length + (domainData.coLead ? 2 : 1)} Team Members
                           </span>
                         </div>
                       </div>
@@ -366,10 +401,16 @@ const MemberScroll = () => {
                                 WebkitScrollbar: { display: 'none' }
                               }}
                             >
-                              {/* Lead Card First */}
-                              <div className="flex-shrink-0 ml-2 ">
+                              {/* Lead Card */}
+                              <div className="flex-shrink-0 ml-2">
                                 <MemberCard member={domainData.lead} isLead={true} />
                               </div>
+
+                              {/* CoLead Card */}
+                              {domainData.coLead && (
+                                <MemberCard member={domainData.coLead} />
+                              )}
+
                               {/* Regular Members */}
                               {domainData.members?.map((member, index) => (
                                 <MemberCard key={index} member={member} />
@@ -387,6 +428,13 @@ const MemberScroll = () => {
                           <MemberCard member={domainData.lead} isLead={true} />
                         </div>
 
+                        {domainData.coLead && (
+                          <div className="flex-shrink-0 z-10 relative">
+                            <MemberCard member={domainData.coLead} isLead={true} />
+                          </div>
+                        )}
+                        
+
                         {/* Scrollable Members Section */}
                         <div className="flex-1 relative w-[50%]">
                           {/* Navigation Buttons */}
@@ -394,14 +442,14 @@ const MemberScroll = () => {
                             onClick={() => scrollLeft(domainName)}
                             className="absolute left-0 top-1/2 transform -translate-y-1/2 -translate-x-10 z-40 p-4 bg-[#1c1919]/95 backdrop-blur-2xl rounded-full border border-gray-600/70 hover:bg-[#fa5935]/20 hover:border-[#fa5935]/70 transition-all duration-300 group shadow-2xl shadow-black/60 hover:shadow-[#fa5935]/40"
                           >
-                            <ChevronLeft className="w-5 h-5 text-white group-hover:text-[#fa5935] transition-colors duration-300 drop-shadow-lg" />
+                            <FaChevronLeft className="w-5 h-5 text-white group-hover:text-[#fa5935] transition-colors duration-300 drop-shadow-lg" />
                           </button>
                           
                           <button
                             onClick={() => scrollRight(domainName)}
                             className="absolute right-0 top-1/2 transform -translate-y-1/2 translate-x-10 z-40 p-4 bg-[#1c1919]/95 backdrop-blur-2xl rounded-full border border-gray-600/70 hover:bg-[#fa5935]/20 hover:border-[#fa5935]/70 transition-all duration-300 group shadow-2xl shadow-black/60 hover:shadow-[#fa5935]/40"
                           >
-                            <ChevronRight className="w-5 h-5 text-white group-hover:text-[#fa5935] transition-colors duration-300 drop-shadow-lg" />
+                            <FaChevronRight className="w-5 h-5 text-white group-hover:text-[#fa5935] transition-colors duration-300 drop-shadow-lg" />
                           </button>
 
                           {/* Enhanced Scrollable Container */}

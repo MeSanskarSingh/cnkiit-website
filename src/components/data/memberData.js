@@ -40,6 +40,16 @@ const domainsData = {
         github: "https://github.com/ojanshu",
       },
     },
+    coLead: {
+      name: "Ojanshu Pati Tripathi",
+      role: "CO-LEAD",
+      image: "/WEB_Ojanshu_Pati_Tripathi.jpeg",
+      socials: {
+        instagram: "https://www.instagram.com/0janshu/",
+        linkedin: "https://www.linkedin.com/in/ojanshu-pati-tripathi/",
+        github: "https://github.com/ojanshu",
+      },
+    },
     members: [
       {
         name: "Soumyadip Maity",

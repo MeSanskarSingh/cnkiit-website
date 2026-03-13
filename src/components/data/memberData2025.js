@@ -1,4 +1,14 @@
-import { Bot, Code, Smartphone, Shield } from "lucide-react";
+import { 
+  FaCode,
+  FaRobot,
+  FaMobileScreen,
+  FaShieldHalved,
+  FaPaintbrush,
+  FaTerminal,
+  FaCloud,
+  FaBullhorn,
+  FaPenNib
+} from "react-icons/fa6";
 
 export const leadership = [
   { 
@@ -6,7 +16,7 @@ export const leadership = [
     name: "Ayush Srivastava", 
     position: "President", 
     image: "/ayush_shrivastava.png",
-    social: {
+    socials: {
       instagram: "#",
       linkedin: "#",
       github: "#",
@@ -17,7 +27,7 @@ export const leadership = [
     name: "Rahul Lenka", 
     position: "Vice President", 
     image: "/rahul_lenka.png",
-    social: {
+    socials: {
       instagram: "www.instagram.com/rahulllll.8",
       linkedin: "https://www.linkedin.com/in/rahul-lenka-3b7018238/",
       github: "#",
@@ -25,15 +35,19 @@ export const leadership = [
   },
 ];
 
+export const heads = [
+  
+];
+
 export const domains = {
   "Web Development": {
-    icon: Code,
+    icon: FaCode,
     color: "from-[#8d0e0e] to-[#fa5935]",
     lead: {
       name: "Ojanshu Pati Tripathi",
       role: "LEAD",
       image: "/WEB_Ojanshu_Pati_Tripathi.jpeg",
-      social: {
+      socials: {
         instagram: "https://www.instagram.com/0janshu/",
         linkedin: "https://www.linkedin.com/in/ojanshu-pati-tripathi/",
         github: "https://github.com/ojanshu",
@@ -43,7 +57,7 @@ export const domains = {
       {
         name: "Soumyadip Maity",
         image: "/WEB_Soumyadip.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/smilingsoumya1/",
           linkedin: "https://www.linkedin.com/in/soumyadip-maity-a77b41282/",
           github: "https://github.com/Soumyadipmaity1",
@@ -52,7 +66,7 @@ export const domains = {
       {
         name: "Aayush",
         image: "/WEB_Ayush.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/ig._aayush/",
           linkedin: "https://www.linkedin.com/in/aayushj19",
           github: "https://github.com/aayushj19/",
@@ -61,7 +75,7 @@ export const domains = {
       {
         name: "Sanskar Singh",
         image: "/WEB_Sanskar_Singh.jpeg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/mesanskarsingh/",
           linkedin: "https://www.linkedin.com/in/mesanskarsingh/",
           github: "https://github.com/MeSanskarSingh",
@@ -70,7 +84,7 @@ export const domains = {
       {
         name: "Eshita Kapat",
         image: "/WEB_Eshita_Kapat.jpeg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/eshita-kapat",
           github: "https://github.com/eshitakapat",
@@ -79,7 +93,7 @@ export const domains = {
       {
         name: "Rahul Ghosh",
         image: "/WEB_Rahul_Ghosh.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/gili_gili_6u",
           linkedin: "https://www.linkedin.com/in/rahul-ghosh-b0b660254",
           github: "#",
@@ -88,7 +102,7 @@ export const domains = {
       {
         name: "Kaushik Verma",
         image: "/WEB_Kaushik_Verma.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/kaushikverma.me",
           linkedin: "https://www.linkedin.com/in/kaushikverma",
           github: "https://github.com/kaushik-2318/",
@@ -97,7 +111,7 @@ export const domains = {
       {
         name: "Archi Shaw",
         image: "/WEB_Archi_Shaw.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/archi-shaw-279a34277",
           github: "#",
@@ -106,7 +120,7 @@ export const domains = {
       {
         name: "Yash Raj Singh",
         image: "/WEB_Yash_Raj_Singh.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/yash-raj-singh-b48756256/",
           github: "#",
@@ -115,13 +129,13 @@ export const domains = {
     ],
   },
   "AI / Machine Learning": {
-    icon: Bot,
+    icon: FaRobot,
     color: "from-[#fa5935] to-[#FF8820]",
     lead: {
       name: "Keshav dudani",
       role: "LEAD",
       image: "/demo.png",
-      social: {
+      socials: {
         instagram: "#",
         linkedin: "#",
         github: "#",
@@ -131,7 +145,7 @@ export const domains = {
       {
         name: "Akshat Gupta",
         image: "/ML_Akshat_Gupta.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/akshatgupta105/",
           github: "https://github.com/Akshat19Ak",
@@ -140,7 +154,7 @@ export const domains = {
       {
         name: "Arpita Aparna Sahay",
         image: "/ML_Arpita_Aparna_Sahay.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/arpita-aparna-125b60305/",
           github: "https://github.com/aashi411",
@@ -149,7 +163,7 @@ export const domains = {
       {
         name: "Gyan Prakash",
         image: "/ML_Gyan_Prakash.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/gyan-prakash-7bb196262",
           github: "https://github.com/Gyanprakash136",
@@ -158,7 +172,7 @@ export const domains = {
       {
         name: "Ishan Chowdhury",
         image: "/ML_Ishan_Chowdhury.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "www.linkedin.com/in/ishan-chowdhury-",
           github: "https://github.com/ishan-chowdhury",
@@ -167,7 +181,7 @@ export const domains = {
       {
         name: "Ishwar Patra",
         image: "/ML_Ishwar_Patra.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/iswar_knows",
           linkedin: "https://www.linkedin.com/in/iswar-patra-95650a336",
           github: "https://github.com/Ishwarpatra/",
@@ -176,7 +190,7 @@ export const domains = {
       {
         name: "Nikita Nayak",
         image: "/ML_Nikita Nayak.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/nikita-nayak-4b46b8261",
           github: "https://github.com/nayakiniki",
@@ -185,7 +199,7 @@ export const domains = {
       {
         name: "Prerit Arya",
         image: "/ML_Prerit Arya.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/prerit_arya_",
           linkedin: "https://www.linkedin.com/in/prerit-arya-86a57427a",
           github: "#",
@@ -194,7 +208,7 @@ export const domains = {
       {
         name: "Suprovo Mallick",
         image: "/ML_Suprovo_Mallick.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/suprovo-mallick-abb582287",
           github: "https://github.com/DYNOSuprovo",
@@ -203,13 +217,13 @@ export const domains = {
     ],
   },
   "Mobile Development": {
-    icon: Smartphone,
+    icon: FaMobileScreen,
     color: "from-[#FF8820] to-[#8d0e0e]",
     lead: {
       name: "Kartavya",
       role: "LEAD",
       image: "/demo.png",
-      social: {
+      socials: {
         instagram: "#",
         linkedin: "#",
         github: "#",
@@ -219,7 +233,7 @@ export const domains = {
       {
         name: "Mihir Raj",
         image: "/APP_Mihir_Raj.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/_mihir.h/",
           linkedin: "https://www.linkedin.com/in/raj-mihir/",
           github: "#",
@@ -228,7 +242,7 @@ export const domains = {
       {
         name: "Ritam Patra",
         image: "/APP_Ritam_Patra.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/ritam-patra/",
           github: "https://github.com/RitamPatra",
@@ -237,7 +251,7 @@ export const domains = {
       {
         name: "Vivek Fatwani",
         image: "/APP_Vivek_Fatwani.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/vivekforsure_",
           linkedin: "https://www.linkedin.com/in/vivek-fatwani",
           github: "#",
@@ -246,13 +260,13 @@ export const domains = {
     ],
   },
   "Cybersecurity": {
-    icon: Shield,
+    icon: FaShieldHalved,
     color: "from-[#fa5935] to-[#8d0e0e]",
     lead: {
       name: "Adwika Sarraf",
       role: "LEAD",
       image: "/CYBER_Adwika_Sarraf.jpg",
-      social: {
+      socials: {
         instagram: "#",
         linkedin: "https://www.linkedin.com/in/adwika-sarraf-b8893326b/",
         github: "#",
@@ -262,7 +276,7 @@ export const domains = {
       {
         name: "Ananya Panda",
         image: "/CYBER_Ananya_Panda.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/ananya-panda-5434b8357",
           github: "https://github.com/Ananyaaa31",
@@ -271,7 +285,7 @@ export const domains = {
       {
         name: "Arghya Bose",
         image: "/CYBER_Arghya_Bose.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "#",
           github: "#",
@@ -280,7 +294,7 @@ export const domains = {
       {
         name: "Arin Srivastava",
         image: "/CYBER_Arin_Srivastava.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/_arrinnn._",
           linkedin: "https://www.linkedin.com/in/arin-srivastava-672947309",
           github: "#",
@@ -289,7 +303,7 @@ export const domains = {
       {
         name: "Ishan Gupta",
         image: "/CYBER_Ishan_Gupta.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/ishangupta294/",
           linkedin: "https://www.linkedin.com/in/ishan-gupta-962a07285/",
           github: "https://github.com/CoderIshanGupta",
@@ -298,7 +312,7 @@ export const domains = {
       {
         name: "Srikanth J",
         image: "/CYBER_Srikanth_J.jpeg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "#",
           github: "#",
@@ -307,13 +321,13 @@ export const domains = {
     ],
   },
   "Design & Branding": {
-    icon: Smartphone,
+    icon: FaPaintbrush,
     color: "from-[#FF8820] to-[#8d0e0e]",
     lead: {
       name: "Krrish Chopra",
       role: "LEAD",
       image: "/DESIGN_Krrish_Chopra.jpg",
-      social: {
+      socials: {
         instagram: "#",
         linkedin: "https://www.linkedin.com/in/krrishchopra7",
         github: "https://github.com/krrishchopra7",
@@ -323,7 +337,7 @@ export const domains = {
       {
         name: "Anusuya Srivastava",
         image: "/DESIGN_Anusuya_Srivastava.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/anusuyyyaa/",
           linkedin: "https://www.linkedin.com/in/anusuyasrivastava",
           github: "https://github.com/anusuyasri",
@@ -332,7 +346,7 @@ export const domains = {
       {
         name: "Ashwika Srivastava",
         image: "/DESIGN_Ashwika_Srivastava.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "www.linkedin.com/in/srivastavaashwika",
           github: "https://github.com/srivastavashwika",
@@ -341,7 +355,7 @@ export const domains = {
       {
         name: "Rupali Pasa",
         image: "/DESIGN_Rupali_Pasa.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/rupalipasa/",
           linkedin: "https://www.linkedin.com/in/rupali-pasa-118a44365",
           github: "#",
@@ -350,7 +364,7 @@ export const domains = {
       {
         name: "Sahithi Jalaparti",
         image: "/DESIGN_Sahithi_Jalaparti.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/itss_sahithii/",
           linkedin: "https://www.linkedin.com/in/sahithi-jalaparti-a7a331214/",
           github: "#",
@@ -359,13 +373,13 @@ export const domains = {
     ],
   },
   "Competitive Programming": {
-    icon: Smartphone,
+    icon: FaTerminal,
     color: "from-[#FF8820] to-[#8d0e0e]",
     lead: {
       name: "Ayush Suman",
       role: "LEAD",
       image: "/CP_Ayush_Suman.jpg",
-      social: {
+      socials: {
         instagram: "#",
         linkedin: "https://www.linkedin.com/in/ayushsuman001",
         github: "https://github.com/ayushsuman001",
@@ -375,7 +389,7 @@ export const domains = {
       {
         name: "Aditya Roy",
         image: "/CP_Aditya_Roy.jpeg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/aditya-roy18",
           github: "https://github.com/Adityaroy000",
@@ -384,7 +398,7 @@ export const domains = {
       {
         name: "Arka Routh",
         image: "/CP_Arka_Routh.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/arka_routh",
           linkedin: "https://www.linkedin.com/in/arka-routh-6b9aba343",
           github: "#",
@@ -393,7 +407,7 @@ export const domains = {
       {
         name: "Arya Roy",
         image: "/CP_Arya_Roy.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/arya-roy-06a608285/",
           github: "https://github.com/AryaRoy2005",
@@ -402,7 +416,7 @@ export const domains = {
       {
         name: "Avni Anand",
         image: "/CP_Avni_Anand.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "#",
           github: "#",
@@ -411,7 +425,7 @@ export const domains = {
       {
         name: "Gorangi Malik",
         image: "/CP_Gorangi_Malik.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/gorangi-malik-bb3229322/",
           github: "https://github.com/Gorangi143",
@@ -420,7 +434,7 @@ export const domains = {
       {
         name: "Kshitij Kumar",
         image: "/CP_Kshitij_Kumar.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/kshitij-kumar04/",
           github: "https://github.com/Kshitij1224",
@@ -429,7 +443,7 @@ export const domains = {
       {
         name: "Mohammad Zeeshan Ahmad",
         image: "/CP_Mohammad_Zeeshan_Ahmad.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/mohammadzeeshanahmad-/",
           github: "https://github.com/zee10524",
@@ -438,7 +452,7 @@ export const domains = {
       {
         name: "Saanket Mondal",
         image: "/CP_Saanket_Mondal.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/mondalsaanket",
           github: "#",
@@ -447,7 +461,7 @@ export const domains = {
       {
         name: "Shubham Kumar",
         image: "/CP_Shubham_Kumar.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/_.shubh.u_/",
           linkedin: "https://www.linkedin.com/in/shubham-kumar-177060345/",
           github: "#",
@@ -456,7 +470,7 @@ export const domains = {
       {
         name: "Sourav Paul",
         image: "/CP_Sourav_Paul.jpeg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/souravvvvv_4",
           linkedin: "www.linkedin.com/in/sourav-paul-64156b278",
           github: "#",
@@ -465,13 +479,13 @@ export const domains = {
     ],
   },
   "Cloud Computing": {
-    icon: Smartphone,
+    icon: FaCloud,
     color: "from-[#FF8820] to-[#8d0e0e]",
     lead: {
       name: "Ankush saini",
       role: "LEAD",
       image: "/demo.png",
-      social: {
+      socials: {
         instagram: "#",
         linkedin: "#",
         github: "#",
@@ -481,7 +495,7 @@ export const domains = {
       {
         name: "Ritwik Rish Raj",
         image: "/CLOUD_Ritwik_Rish_Raj.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/ritwik-rish-raj-4880a8322/",
           github: "https://github.com/RitwikRishRaj",
@@ -490,7 +504,7 @@ export const domains = {
       {
         name: "Sourish Dey",
         image: "/CLOUD_Sourish_Dey.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/sourish_dey_/",
           linkedin: "https://www.linkedin.com/in/sourish-dey-20b170206",
           github: "#",
@@ -499,13 +513,13 @@ export const domains = {
     ],
   },
   "Marketing & PR": {
-    icon: Smartphone,
+    icon: FaBullhorn,
     color: "from-[#FF8820] to-[#8d0e0e]",
     lead: {
       name: "Ayush Lohia",
       role: "LEAD",
       image: "/MARKETING_Ayush_Lohia.jpg",
-      social: {
+      socials: {
         instagram: "#",
         linkedin: "https://linkedin.com/in/ayushlohia15704/",
         github: "https://github.com/arMOULD560",
@@ -515,7 +529,7 @@ export const domains = {
       {
         name: "Akshat Singh",
         image: "/MARKETING_Akshat_Singh.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/akshat_6353/",
           linkedin: "https://www.linkedin.com/in/akshat-singh-65b190320",
           github: "#",
@@ -524,7 +538,7 @@ export const domains = {
       {
         name: "Mayank Malik",
         image: "/MARKETING_Mayank_Malik.jpeg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/mayank.19__",
           linkedin: "https://linkedin.com/in/mayankmalik3009",
           github: "#",
@@ -533,7 +547,7 @@ export const domains = {
       {
         name: "Ritesh Kumar Singh",
         image: "/MARKETING_Ritesh_Kumar_Singh.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/ritesh-kumar-singh-2228b031b",
           github: "#",
@@ -542,7 +556,7 @@ export const domains = {
       {
         name: "Riya Rastogi",
         image: "/MARKETING_Riya_Rastogi.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "#",
           github: "#",
@@ -551,7 +565,7 @@ export const domains = {
       {
         name: "Sanket Kumar Gupta",
         image: "/MARKETING_Sanket_Kumar_Gupta.jpg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "#",
           github: "#",
@@ -560,13 +574,13 @@ export const domains = {
     ],
   },
   "Administration": {
-    icon: Smartphone,
+    icon: FaShieldHalved,
     color: "from-[#FF8820] to-[#8d0e0e]",
     lead: {
       name: "Shubham Agarwal",
       role: "LEAD",
       image: "/ADMIN_Shubham_Agarwal.jpg",
-      social: {
+      socials: {
         instagram: "https://www.instagram.com/shubham2.303",
         linkedin: "https://www.linkedin.com/in/sagarwal95",
         github: "https://github.com/ShubhamGoodBoy",
@@ -576,7 +590,7 @@ export const domains = {
       {
         name: "Navprabhat Mishra",
         image: "/ADMIN_Navprabhat_Mishra.jpeg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "#",
           github: "#",
@@ -585,7 +599,7 @@ export const domains = {
       {
         name: "Ronit Chandra",
         image: "/ADMIN_Ronit_Chandra.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/ronith.chandra",
           linkedin: "https://www.linkedin.com/in/ronith-chandra-2016a2283",
           github: "#",
@@ -594,13 +608,13 @@ export const domains = {
     ],
   },
   "Content Writing": {
-    icon: Smartphone,
+    icon: FaPenNib,
     color: "from-[#FF8820] to-[#8d0e0e]",
     lead: {
       name: "Arghajit Acharjee",
       role: "LEAD",
       image: "/CONTENT_Arghajit_Acharjee.jpeg",
-      social: {
+      socials: {
         instagram: "https://www.instagram.com/arghajitacharya/",
         linkedin: "https://www.linkedin.com/in/arghajitacharya/",
         github: "#",
@@ -610,7 +624,7 @@ export const domains = {
       {
         name: "Pushpita Ghosh",
         image: "/CONTENT_Pushpita_Ghosh.jpg",
-        social: {
+        socials: {
           instagram: "https://www.instagram.com/virtue_in_velvet",
           linkedin: "https://www.linkedin.com/in/pushpita-ghosh-0394762aa",
           github: "#",
@@ -619,7 +633,7 @@ export const domains = {
       {
         name: "Swayam Gupta",
         image: "/CONTENT_Swayam_Gupta.jpeg",
-        social: {
+        socials: {
           instagram: "#",
           linkedin: "https://www.linkedin.com/in/swayam-gupta-a62b66329/",
           github: "https://github.com/GSWAYAM9",
